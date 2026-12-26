@@ -1,0 +1,20 @@
+{
+  "name": "jai-paul-salon-loyalty",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jai Paul Salon — digital loyalty card, QR check-in, Spin & Win, packages, referrals and win-back offers.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "qr": "node scripts/generate-qr.js",
+    "test": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "qrcode": "^1.5.4"
+  }
+}
